@@ -10,6 +10,7 @@ function App() {
   return (
     <>
       <h1>Hello this is the main branch code </h1>
+      <p>this is my new feature </p>
     </>
   )
 }
